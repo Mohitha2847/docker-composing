@@ -39,8 +39,5 @@ docker ps
 
 The Flask application runs on:
 
-http://localhost:5000
-
-The MySQL database runs on:
-
 http://127.0.0.1:5000
+
